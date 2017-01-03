@@ -9,4 +9,6 @@ Generally, following the Guidebook is all you need to play the Windows Store ver
 There are some things to be aware of:
 * only "tty" windows are supported currently
 * mouse is supported by default and you can turn on the clicklook option
-* the 'x' command currently causes the game to save and exit (developer hack left in by mistake to be addressed very shortly)
+* setting options by environment variables is not supported.
+* finding the defaults.nh file (used to set options) can be difficult.  It can be found in the local cache for your store application.  Generally, it can be found at:
+    c:\users\yourusername\AppData\Local\Packages\56403BartletSoftware.Nethack_9axwkv1njepk4\LocalStateAppData\Local\Packages\56403BartletSoftware.Nethack_9axwkv1njepk4\LocalState\defaults.nh
