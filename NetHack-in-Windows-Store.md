@@ -7,5 +7,5 @@ Information specific to the Windows Store NetHack application can be found right
 Generally, following the Guidebook is all you need to play the Windows Store version of NetHack.
 
 There are some things to be aware of:
-* blah
-* blah 
+* only "tty" windows are supported currently
+* mouse is supported by default and you can turn on the clicklook option
