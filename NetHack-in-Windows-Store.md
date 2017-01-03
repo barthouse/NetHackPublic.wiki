@@ -12,3 +12,4 @@ There are some things to be aware of:
 * setting options by environment variables is not supported.
 * finding the defaults.nh file (used to set options) can be difficult.  It can be found in the local cache for your store application.  Generally, it can be found at:
     c:\users\yourusername\AppData\Local\Packages\56403BartletSoftware.Nethack_9axwkv1njepk4\LocalStateAppData\Local\Packages\56403BartletSoftware.Nethack_9axwkv1njepk4\LocalState\defaults.nh
+* we will make setting persistent options easier in the next release (couple of weeks)
