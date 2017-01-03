@@ -9,4 +9,4 @@ Generally, following the Guidebook is all you need to play the Windows Store ver
 There are some things to be aware of:
 * only "tty" windows are supported currently
 * mouse is supported by default and you can turn on the clicklook option
-* the 'x' command currently causes the game to save and exit (developer hack left in by mistake)
+* the 'x' command currently causes the game to save and exit (developer hack left in by mistake to be addressed very shortly)
