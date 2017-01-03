@@ -1,1 +1,1 @@
-If you have any problems running NetHack in the Windows Store, feel free to submit an issue.
+If you have any problems running NetHack in the Windows Store, feel free to submit an issue here: [Issues](https://github.com/barthouse/NetHackPublic/issues)
