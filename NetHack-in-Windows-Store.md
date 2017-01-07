@@ -13,4 +13,6 @@ There are some things to be aware of:
 * finding the defaults.nh file (used to set options) can be difficult.  It can be found in the local data for your store application.  Assuming your apps are stored on your 'C' drive and your username is 'yourusernam', it can be found at:
     c:\users\yourusername\AppData\Local\Packages\56403BartletSoftware.Nethack_9axwkv1njepk4\LocalState\defaults.nh
 * we will make setting persistent options easier in the next release
- 
+
+Known Issues:
+* Attempting to bring up the options ('O') will crash the application.  This has been fixed and will be available in release 1.1.8.0 (due 1/7/2017)
