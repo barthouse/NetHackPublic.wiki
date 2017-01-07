@@ -15,4 +15,5 @@ There are some things to be aware of:
 * we will make setting persistent options easier in the next release
 
 Known Issues:
-* Attempting to bring up the options ('O') will crash the application.  This has been fixed and will be available in release 1.1.8.0 (due 1/7/2017)
+* Attempting to bring up the options ('O') will crash the application.  This has been fixed and will be available in release 1.1.8.0 (should be in store 1/7/2017)
+* Using the keypad with numlock on will cause your character to make two moves.  Turn off numlock and things should work fine.  This will be fixed in release 1.1.9.0 (should be in store 1/8/2017)
