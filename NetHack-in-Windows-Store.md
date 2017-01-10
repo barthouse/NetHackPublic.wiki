@@ -2,8 +2,6 @@ NetHack is now available in the Windows Store.
 
 Need help playing NetHack?  Please checkout the [Guidebook](https://github.com/barthouse/NetHackPublic/blob/Nethack-3.6.0.uwp/doc/Guidebook.txt) for general information on playing NetHack.
 
-Information specific to the Windows Store NetHack application can be found here.
-
 Generally, following the Guidebook is all you need to play the Windows Store version of NetHack.
 
 Some items of note about the Windows Store port of NetHack:
