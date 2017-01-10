@@ -16,4 +16,5 @@ Some items of note about the Windows Store port of NetHack:
 
 Known Issues:
 * Attempting to bring up the options ('O') will crash the application.  This has been fixed and will be available in release 1.1.8.0 (should be in store by 1/9/2017)
-* Using the keypad with numlock on will cause your character to make two moves.  Turn off numlock and things should work.  This reduces functionality a bit and will be fixed in release 1.1.9.0 (should be in store 1/11/2017)
+* Using the keypad with numlock on will cause your character to make two moves.  Turn off numlock and things should work.  This reduces functionality a bit has been fixed in release 1.1.9.0 (should be in store 1/11/2017)
+
